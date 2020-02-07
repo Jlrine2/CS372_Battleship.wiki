@@ -1,3 +1,5 @@
+```
+
 Data:
   Ships:
     location:
@@ -37,3 +39,4 @@ Func DoesCoordHitShip(x,y):
       ship.hit(x,y)
       return true
   retrun false
+```
